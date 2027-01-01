@@ -1,0 +1,62 @@
+# AI File Manager
+
+> Fast, native two-panel file manager for macOS: instant search, duplicates, disk map, batch rename and an assistant for your own Claude or ChatGPT account.
+
+Platform: macOS 26 or later. Price: free. Version: 1.0. Author: Mariusz Lala.
+
+## Features
+
+- Say it. See the plan. Approve it. Ask in your own words, by typing or by voice. The assistant works with your own Claude or ChatGPT account, or with Apple Intelligence on your Mac. No API keys to copy.
+- Find anything. Before you finish typing. Press ⌘K and start typing. Results from every place you have allowed appear right away, by name or by what is inside the file. Commands are in the same box.
+- Your hands stay on the keys. If you know Total Commander, Double Commander or Midnight Commander, you already know how to use it. Every shortcut can be changed.
+- See what takes up space. The disk map shows the biggest folders at a glance. Step inside to find the culprit.
+- Keep one. Lose the copies. Finds identical files by content, keeps the newest and moves the rest to the Trash.
+- Rename hundreds at once. Numbers, dates and photo details in the name. You see every new name before you agree.
+- Forgotten files, found. Lists the largest files and the ones you have not opened for months. You choose what goes.
+- Shelf: Collect files from many folders, then copy or move them all at once.
+- Mail: Send files as they are, zipped or with smaller photos.
+- AirDrop: One shortcut from any folder.
+- ZIP: Compress and unpack without leaving the panel.
+- Folder compare: See what is missing and what is newer on each side.
+- Tabs and favorites: Keep your projects one key away.
+- Claude Code projects: Move a project folder and its conversations move with it.
+- Accessible: Larger text, strong contrast and full keyboard control.
+
+## Questions
+
+### What is AI File Manager?
+AI File Manager is a native two-panel file manager for macOS. It lets you copy, move, rename, find and tidy up files from the keyboard, and it has an optional AI assistant that prepares changes for you to approve.
+
+### How is it different from Finder?
+You see two folders side by side and move files between them with one key. Search, preview, duplicates, a disk map, batch rename and folder comparison are in the same window. You can keep using Finder alongside it.
+
+### Is it an alternative to Total Commander or Double Commander on a Mac?
+Yes. It uses the familiar two-panel layout and the same function keys, such as F5 to copy and F6 to move, in an app designed for macOS.
+
+### Do I have to pay extra for AI?
+No. The assistant uses the Claude or ChatGPT subscription you already have, so there is no second AI plan and no charge per question from us. Your requests count toward the limits of your plan. Apple Intelligence needs no subscription.
+
+### Do I need an API key for Claude or ChatGPT?
+No. You sign in to Claude Code or Codex with your own account, and the assistant works through it. There is nothing to copy or paste.
+
+### Does it work without AI?
+Yes. The assistant is off until you turn it on, and everything else works without it.
+
+### Can the assistant delete or change files on its own?
+No. It prepares a plan that lists every step. Nothing happens until you approve it, and you can undo it.
+
+### Are my files sent to the internet?
+Not by the file manager itself. If you use the assistant with Claude or ChatGPT, the provider receives your conversation and file details such as names and dates. File contents are sent only with your consent. Apple Intelligence works on your Mac.
+
+### How much does it cost?
+Version 1.0 is free. Additional paid features may come later, and you will always see the price first.
+
+### Which Macs does it run on?
+Any Mac with macOS 26 or later.
+
+## Pages
+
+- [Home](https://mariuszteam.github.io/ai-file-manager/)
+- [Support](https://mariuszteam.github.io/ai-file-manager/support.html)
+- [Privacy policy](https://mariuszteam.github.io/ai-file-manager/privacy.html)
+- [Polish version](https://mariuszteam.github.io/ai-file-manager/pl/)
