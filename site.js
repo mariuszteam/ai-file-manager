@@ -23,7 +23,7 @@ addEventListener('DOMContentLoaded', () => {
     const to = parseFloat(found[0].replace(',', '.')), from = +e.dataset.from, start = performance.now();
     e.setAttribute('aria-label', text);
     const step = now => {
-      const k = Math.min(1, (now - start) / 1600), v = from + (to - from) * (1 - (1 - k) ** 4);
+      const k = Math.min(1, (now - start) / 2200), v = from + (to - from) * (1 - (1 - k) ** 4);
       e.textContent = k === 1 ? text : text.replace(found[0], comma ? v.toFixed(digits).replace('.', ',') : v.toFixed(digits));
       if (k < 1) requestAnimationFrame(step);
     };
@@ -54,15 +54,17 @@ addEventListener('DOMContentLoaded', () => {
   if (story) story.classList.add('live');
   const screen = story && story.querySelector('.screen'), shade = story && story.querySelector('.shade');
   const says = story ? [0, 1, 2, 3].map(n => story.querySelector('.s' + n)) : [];
+  // Obraz dogania przewijanie, więc także skokowe kółko myszy daje płynny ruch.
+  let at = scrollY, last = 0;
   const draw = () => {
     const w = document.documentElement.clientWidth, h = innerHeight;
     if (hero) {
-      const k = Math.min(1, scrollY / (h * .9));
+      const k = Math.min(1, at / (h * .9));
       hero.style.transform = `perspective(1600px) rotateX(${9 * (1 - k)}deg) scale(${.94 + .06 * k})`;
     }
     if (!story) return;
-    const box = story.getBoundingClientRect(), p = part(-box.top, 0, box.height - h);
-    if (box.top > h || box.bottom < 0) return;
+    const box = story.getBoundingClientRect(), p = part(at - scrollY - box.top, 0, box.height - h);
+    if (screen.style.width && (box.top > h * 1.5 || box.bottom < 0)) return;
     const small = w <= 760;
     // Rozmiar okna na początku; rozmowa zajmuje w nim prawą część (środek 88,4% i 63%, szerokość 23,5%, wysokość 74%).
     const wide = Math.min(1120, w * .93, (h * .5) * 1.6 + (small ? 999 : 0)), high = wide / 1.6;
@@ -81,7 +83,14 @@ addEventListener('DOMContentLoaded', () => {
     says.forEach((e, n) => e.classList.toggle('on', n === now));
   };
   let waiting = false;
-  const ask = () => { if (!waiting) { waiting = true; requestAnimationFrame(() => { waiting = false; draw(); }); } };
+  const frame = now => {
+    const gap = scrollY - at;
+    at = Math.abs(gap) < .5 ? scrollY : at + gap * (1 - Math.exp(-Math.min(50, now - last) / 110));
+    last = now;
+    draw();
+    if (at === scrollY) waiting = false; else requestAnimationFrame(frame);
+  };
+  const ask = () => { if (!waiting) { waiting = true; last = performance.now() - 16; requestAnimationFrame(frame); } };
   addEventListener('scroll', ask, { passive: true });
   addEventListener('resize', ask);
   draw();
