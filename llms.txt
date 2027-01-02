@@ -2,11 +2,12 @@
 
 > Fast, native two-panel file manager for macOS: instant search, duplicates, disk map, batch rename and an assistant for your own Claude or ChatGPT account.
 
-Platform: macOS 26 or later. Price: free. Version: 1.0. Author: Mariusz Lala.
+Platform: macOS 26 or later. Price: free. Version: 1.1. Author: Mariusz Lala.
 
 ## Features
 
 - Say it. See the plan. Approve it. Ask in your own words, by typing or by voice. The assistant works with your own Claude or ChatGPT account, or with Apple Intelligence on your Mac. No API keys to copy.
+- Saved actions: Save the tidying up you repeat as an action and run it with one click. A rule needs no AI and always works the same way. Saved actions, reminders and conversation history are Pro features. In version 1.1 they are free.
 - Find anything. Before you finish typing. Press ⌘K and start typing. Results from every place you have allowed appear right away, by name or by what is inside the file. Commands are in the same box.
 - Your hands stay on the keys. If you know Total Commander, Double Commander or Midnight Commander, you already know how to use it. Every shortcut can be changed.
 - See what takes up space. The disk map shows the biggest folders at a glance. Step inside to find the culprit.
@@ -49,7 +50,13 @@ No. It prepares a plan that lists every step. Nothing happens until you approve 
 Not by the file manager itself. If you use the assistant with Claude or ChatGPT, the provider receives your conversation and file details such as names and dates. File contents are sent only with your consent. Apple Intelligence works on your Mac.
 
 ### How much does it cost?
-Version 1.0 is free. Additional paid features may come later, and you will always see the price first.
+Version 1.1 is free, including the Pro features.
+
+### What is Pro?
+Pro is a set of extra features: saved actions, reminders and conversation history. They are free in versions earlier than 2.0. From version 2.0, Pro will be a one-time purchase after a free 30-day trial, without a subscription. If your first version from the App Store is earlier than 2.0, the Pro features released before 2.0 stay free for you.
+
+### Do saved actions need AI?
+No. A rule works without AI: you choose the files, the action and the folder. You can also save a request for the assistant, if you use one. Both show a plan that you approve.
 
 ### Which Macs does it run on?
 Any Mac with macOS 26 or later.
